@@ -5,7 +5,7 @@ Everyone has their own theory of what it means, in this repository I will analyz
 </p>
 
 <p>
-Character strings are the fundamental building blocks of computer science. The alphabet on which strings are defined may vary depending on the application. For our purposes, an alphabet is defined as any finite non-empty set. The elements of the alphabet are the symbols of the alphabet. We generally use the uppercase Greek letters Σ and Γ to indicate alphabets, here are some examples of alphabets.
+Character strings are the fundamental building blocks of computer science. The alphabet on which strings are defined may vary depending on the application. For our purposes, an alphabet is defined as any finite non-empty set. The elements of the alphabet are the symbols of the alphabet. We generally use the uppercase Greek letter Σ to indicate alphabets, here are some examples of alphabets.
 </p>
 
 <p align = "center">
