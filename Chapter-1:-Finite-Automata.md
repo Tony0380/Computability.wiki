@@ -28,7 +28,7 @@ The class of languages that can be recognized by this type of automata is called
 
 What if there were two such transitions:
 * δ₁ : q0 × 1 ➔ q1
-* δ₁ : q0 × 1 ➔ q0
+* δ₂ : q0 × 1 ➔ q0
 
 The automata is faced with a choice on the computation to be performed, we are faced with a form of **NON-determinism**
 
