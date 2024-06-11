@@ -41,6 +41,6 @@ The difference between a deterministic finite automata, referred to by the acron
 
 _ɛ is a symbol that indicates that a string symbol is not being consumed to perform the transition, in the application you can use it with "$"_
 
-How does a non-deterministic automaton compute?
+How does a non-deterministic automata compute?
 
 In the presence of one or more directions to be taken to continue the computation, the machine takes them all in **parallel**, at the end, if in **at least one** computation it has reached a final state, the string can be said to be accepted
